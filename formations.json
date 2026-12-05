@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:50:42.966Z",
+  "updatedAt": "2026-12-05T10:10:18.048Z",
   "teams": {
     "ARI": {
       "base": [
@@ -1754,9 +1754,9 @@
           "jersey": "98"
         },
         {
-          "slug": "malcolm-rodriguez",
+          "slug": "kj-britt",
           "posLabel": "MLB",
-          "jersey": "44"
+          "jersey": "35"
         },
         {
           "slug": "derrick-barnes",
@@ -1811,14 +1811,14 @@
           "jersey": "98"
         },
         {
-          "slug": "malcolm-rodriguez",
-          "posLabel": "MLB",
-          "jersey": "44"
-        },
-        {
           "slug": "derrick-barnes",
           "posLabel": "LB",
           "jersey": "55"
+        },
+        {
+          "slug": "trevor-nowaske",
+          "posLabel": "SLB",
+          "jersey": "53"
         },
         {
           "slug": "roger-mccreary",
@@ -2926,9 +2926,9 @@
           "jersey": "20"
         },
         {
-          "slug": "rodney-shelley",
+          "slug": "deane-leonard",
           "posLabel": "CB",
-          "jersey": "24"
+          "jersey": "33"
         },
         {
           "slug": "elijah-molden",
@@ -2945,9 +2945,9 @@
     "LAR": {
       "base": [
         {
-          "slug": "myles-garrett",
+          "slug": "josaiah-stewart",
           "posLabel": "LOLB",
-          "jersey": "95"
+          "jersey": "10"
         },
         {
           "slug": "braden-fiske",
@@ -3002,9 +3002,9 @@
       ],
       "nickel": [
         {
-          "slug": "myles-garrett",
+          "slug": "josaiah-stewart",
           "posLabel": "LOLB",
-          "jersey": "95"
+          "jersey": "10"
         },
         {
           "slug": "braden-fiske",
@@ -3059,9 +3059,9 @@
       ],
       "dime": [
         {
-          "slug": "myles-garrett",
+          "slug": "josaiah-stewart",
           "posLabel": "LOLB",
-          "jersey": "95"
+          "jersey": "10"
         },
         {
           "slug": "braden-fiske",
@@ -5061,9 +5061,9 @@
           "jersey": "25"
         },
         {
-          "slug": "antoine-winfield-jr",
+          "slug": "ifeatu-melifonwu",
           "posLabel": "FS",
-          "jersey": "31"
+          "jersey": "5"
         },
         {
           "slug": "tykee-smith",
@@ -5118,9 +5118,9 @@
           "jersey": "22"
         },
         {
-          "slug": "antoine-winfield-jr",
+          "slug": "ifeatu-melifonwu",
           "posLabel": "FS",
-          "jersey": "31"
+          "jersey": "5"
         },
         {
           "slug": "tykee-smith",
@@ -5175,9 +5175,9 @@
           "jersey": "25"
         },
         {
-          "slug": "antoine-winfield-jr",
+          "slug": "ifeatu-melifonwu",
           "posLabel": "FS",
-          "jersey": "31"
+          "jersey": "5"
         },
         {
           "slug": "tykee-smith",
@@ -5239,9 +5239,9 @@
           "jersey": "23"
         },
         {
-          "slug": "tony-adams",
+          "slug": "alontae-taylor",
           "posLabel": "SS",
-          "jersey": "29"
+          "jersey": "24"
         }
       ],
       "nickel": [
@@ -5338,14 +5338,14 @@
           "jersey": "18"
         },
         {
-          "slug": "marcus-harris",
-          "posLabel": "NB",
-          "jersey": "26"
-        },
-        {
           "slug": "alontae-taylor",
           "posLabel": "NB",
           "jersey": "24"
+        },
+        {
+          "slug": "marcus-harris",
+          "posLabel": "NB",
+          "jersey": "26"
         },
         {
           "slug": "kevin-winston-jr",
