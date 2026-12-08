@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:58:08.618Z",
+  "updatedAt": "2026-12-08T12:48:02.937Z",
   "teams": {
     "ARI": {
       "base": [
@@ -1292,14 +1292,14 @@
           "jersey": "57"
         },
         {
+          "slug": "carson-schwesinger",
+          "posLabel": "WILL",
+          "jersey": "49"
+        },
+        {
           "slug": "quincy-williams",
           "posLabel": "MIKE",
           "jersey": "5"
-        },
-        {
-          "slug": "easton-mascarenas-arnold",
-          "posLabel": "SAM",
-          "jersey": "42"
         },
         {
           "slug": "denzel-ward",
@@ -1349,9 +1349,9 @@
           "jersey": "57"
         },
         {
-          "slug": "quincy-williams",
-          "posLabel": "MIKE",
-          "jersey": "5"
+          "slug": "carson-schwesinger",
+          "posLabel": "WILL",
+          "jersey": "49"
         },
         {
           "slug": "denzel-ward",
@@ -2945,9 +2945,9 @@
     "LAR": {
       "base": [
         {
-          "slug": "josaiah-stewart",
+          "slug": "myles-garrett",
           "posLabel": "LOLB",
-          "jersey": "10"
+          "jersey": "95"
         },
         {
           "slug": "braden-fiske",
@@ -3002,9 +3002,9 @@
       ],
       "nickel": [
         {
-          "slug": "josaiah-stewart",
+          "slug": "myles-garrett",
           "posLabel": "LOLB",
-          "jersey": "10"
+          "jersey": "95"
         },
         {
           "slug": "braden-fiske",
@@ -3059,9 +3059,9 @@
       ],
       "dime": [
         {
-          "slug": "josaiah-stewart",
+          "slug": "myles-garrett",
           "posLabel": "LOLB",
-          "jersey": "10"
+          "jersey": "95"
         },
         {
           "slug": "braden-fiske",
@@ -3825,9 +3825,9 @@
           "jersey": "91"
         },
         {
-          "slug": "john-ridgeway-iii",
+          "slug": "colby-wooden",
           "posLabel": "DL3",
-          "jersey": "95"
+          "jersey": "50"
         },
         {
           "slug": "cameron-jordan",
@@ -3872,14 +3872,14 @@
           "jersey": "99"
         },
         {
-          "slug": "khristian-boyd",
-          "posLabel": "DT",
-          "jersey": "97"
-        },
-        {
           "slug": "vernon-broughton",
           "posLabel": "DL",
           "jersey": "91"
+        },
+        {
+          "slug": "colby-wooden",
+          "posLabel": "DL3",
+          "jersey": "50"
         },
         {
           "slug": "cameron-jordan",
@@ -3929,14 +3929,14 @@
           "jersey": "99"
         },
         {
-          "slug": "khristian-boyd",
-          "posLabel": "DT",
-          "jersey": "97"
-        },
-        {
           "slug": "vernon-broughton",
           "posLabel": "DL",
           "jersey": "91"
+        },
+        {
+          "slug": "colby-wooden",
+          "posLabel": "DL3",
+          "jersey": "50"
         },
         {
           "slug": "cameron-jordan",
