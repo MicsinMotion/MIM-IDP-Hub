@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:14:14.617Z",
+  "updatedAt": "2026-12-10T16:21:05.545Z",
   "teams": {
     "ARI": {
       "base": [
@@ -3494,9 +3494,9 @@
           "jersey": "55"
         },
         {
-          "slug": "ivan-pace-jr",
+          "slug": "blake-cashman",
           "posLabel": "MLB",
-          "jersey": "0"
+          "jersey": "51"
         },
         {
           "slug": "isaiah-rodgers",
@@ -3546,9 +3546,9 @@
           "jersey": "55"
         },
         {
-          "slug": "ivan-pace-jr",
+          "slug": "blake-cashman",
           "posLabel": "MLB",
-          "jersey": "0"
+          "jersey": "51"
         },
         {
           "slug": "isaiah-rodgers",
@@ -3598,9 +3598,9 @@
           "jersey": "43"
         },
         {
-          "slug": "eric-wilson",
-          "posLabel": "WLB",
-          "jersey": "55"
+          "slug": "blake-cashman",
+          "posLabel": "MLB",
+          "jersey": "51"
         },
         {
           "slug": "isaiah-rodgers",
@@ -3964,9 +3964,9 @@
           "jersey": "25"
         },
         {
-          "slug": "lorenzo-styles-jr",
-          "posLabel": "S",
-          "jersey": "36"
+          "slug": "christian-braswell",
+          "posLabel": "CB",
+          "jersey": ""
         },
         {
           "slug": "jonas-sanker",
