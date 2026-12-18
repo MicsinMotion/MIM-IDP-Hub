@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:01:54.781Z",
+  "updatedAt": "2026-12-18T07:44:26.089Z",
   "teams": {
     "ARI": {
       "base": [
@@ -620,9 +620,9 @@
           "jersey": "21"
         },
         {
-          "slug": "tecory-couch",
+          "slug": "maxwell-hairston",
           "posLabel": "CB",
-          "jersey": "33"
+          "jersey": "1"
         },
         {
           "slug": "cole-bishop",
@@ -672,14 +672,14 @@
           "jersey": "21"
         },
         {
-          "slug": "tecory-couch",
-          "posLabel": "CB",
-          "jersey": "33"
-        },
-        {
           "slug": "maxwell-hairston",
           "posLabel": "CB",
           "jersey": "1"
+        },
+        {
+          "slug": "jordan-hancock",
+          "posLabel": "NCB",
+          "jersey": "37"
         },
         {
           "slug": "cole-bishop",
@@ -1235,14 +1235,14 @@
           "jersey": "57"
         },
         {
-          "slug": "easton-mascarenas-arnold",
-          "posLabel": "MIKE",
-          "jersey": "42"
-        },
-        {
           "slug": "quincy-williams",
           "posLabel": "LB",
           "jersey": "5"
+        },
+        {
+          "slug": "easton-mascarenas-arnold",
+          "posLabel": "LB2",
+          "jersey": "42"
         },
         {
           "slug": "justin-jefferson",
@@ -1292,14 +1292,14 @@
           "jersey": "57"
         },
         {
-          "slug": "easton-mascarenas-arnold",
-          "posLabel": "MIKE",
-          "jersey": "42"
-        },
-        {
           "slug": "quincy-williams",
           "posLabel": "LB",
           "jersey": "5"
+        },
+        {
+          "slug": "easton-mascarenas-arnold",
+          "posLabel": "LB2",
+          "jersey": "42"
         },
         {
           "slug": "denzel-ward",
@@ -2614,9 +2614,9 @@
           "jersey": "92"
         },
         {
-          "slug": "ashton-gillotte",
+          "slug": "felix-anudike-uzomah",
           "posLabel": "RDE",
-          "jersey": "97"
+          "jersey": "91"
         },
         {
           "slug": "drue-tranquill",
@@ -2671,9 +2671,9 @@
           "jersey": "92"
         },
         {
-          "slug": "ashton-gillotte",
+          "slug": "felix-anudike-uzomah",
           "posLabel": "RDE",
-          "jersey": "97"
+          "jersey": "91"
         },
         {
           "slug": "drue-tranquill",
@@ -2728,9 +2728,9 @@
           "jersey": "92"
         },
         {
-          "slug": "ashton-gillotte",
+          "slug": "felix-anudike-uzomah",
           "posLabel": "RDE",
-          "jersey": "97"
+          "jersey": "91"
         },
         {
           "slug": "nick-bolton",
@@ -3830,9 +3830,9 @@
           "jersey": "50"
         },
         {
-          "slug": "cameron-jordan",
+          "slug": "carl-granderson",
           "posLabel": "ROLB",
-          "jersey": "94"
+          "jersey": "96"
         },
         {
           "slug": "kaden-elliss",
@@ -3882,9 +3882,9 @@
           "jersey": "50"
         },
         {
-          "slug": "cameron-jordan",
+          "slug": "carl-granderson",
           "posLabel": "ROLB",
-          "jersey": "94"
+          "jersey": "96"
         },
         {
           "slug": "kaden-elliss",
@@ -3939,9 +3939,9 @@
           "jersey": "50"
         },
         {
-          "slug": "cameron-jordan",
+          "slug": "carl-granderson",
           "posLabel": "ROLB",
-          "jersey": "94"
+          "jersey": "96"
         },
         {
           "slug": "kaden-elliss",
@@ -4997,13 +4997,18 @@
           "jersey": "29"
         },
         {
-          "slug": "nehemiah-pritchett",
+          "slug": "trevon-diggs",
           "posLabel": "CB",
-          "jersey": "28"
+          "jersey": "16"
+        },
+        {
+          "slug": "ty-okada",
+          "posLabel": "S",
+          "jersey": "39"
         },
         {
           "slug": "nick-emmanwori",
-          "posLabel": "CB",
+          "posLabel": "FS",
           "jersey": "3"
         },
         {
