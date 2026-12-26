@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:34:05.420Z",
+  "updatedAt": "2026-12-26T08:08:27.574Z",
   "teams": {
     "ARI": {
       "base": [
@@ -39,9 +39,9 @@
           "jersey": "50"
         },
         {
-          "slug": "keitrel-clark",
+          "slug": "kalen-king",
           "posLabel": "RCB",
-          "jersey": "13"
+          "jersey": "35"
         },
         {
           "slug": "denzel-burke",
@@ -91,9 +91,9 @@
           "jersey": "50"
         },
         {
-          "slug": "keitrel-clark",
+          "slug": "kalen-king",
           "posLabel": "RCB",
-          "jersey": "13"
+          "jersey": "35"
         },
         {
           "slug": "denzel-burke",
@@ -143,9 +143,9 @@
           "jersey": "1"
         },
         {
-          "slug": "keitrel-clark",
+          "slug": "kalen-king",
           "posLabel": "RCB",
-          "jersey": "13"
+          "jersey": "35"
         },
         {
           "slug": "denzel-burke",
@@ -158,9 +158,9 @@
           "jersey": "24"
         },
         {
-          "slug": "max-melton",
+          "slug": "garrett-williams",
           "posLabel": "CB",
-          "jersey": "16"
+          "jersey": "21"
         },
         {
           "slug": "wydett-williams-jr",
@@ -331,9 +331,9 @@
           "jersey": "12"
         },
         {
-          "slug": "billy-bowman-jr",
-          "posLabel": "NB",
-          "jersey": "33"
+          "slug": "mike-hughes",
+          "posLabel": "CB",
+          "jersey": "21"
         },
         {
           "slug": "xavier-watts",
@@ -528,9 +528,9 @@
           "jersey": "15"
         },
         {
-          "slug": "landon-jackson",
+          "slug": "tj-sanders",
           "posLabel": "DE",
-          "jersey": "94"
+          "jersey": "98"
         },
         {
           "slug": "ed-oliver",
@@ -585,9 +585,9 @@
           "jersey": "15"
         },
         {
-          "slug": "landon-jackson",
+          "slug": "tj-sanders",
           "posLabel": "DE",
-          "jersey": "94"
+          "jersey": "98"
         },
         {
           "slug": "ed-oliver",
@@ -642,9 +642,9 @@
           "jersey": "15"
         },
         {
-          "slug": "landon-jackson",
+          "slug": "tj-sanders",
           "posLabel": "DE",
-          "jersey": "94"
+          "jersey": "98"
         },
         {
           "slug": "ed-oliver",
@@ -716,9 +716,9 @@
           "jersey": "98"
         },
         {
-          "slug": "patrick-jones-ii",
+          "slug": "trevis-gipson",
           "posLabel": "ROLB",
-          "jersey": "91"
+          "jersey": "52"
         },
         {
           "slug": "bobby-okereke",
@@ -768,9 +768,9 @@
           "jersey": "98"
         },
         {
-          "slug": "patrick-jones-ii",
+          "slug": "trevis-gipson",
           "posLabel": "ROLB",
-          "jersey": "91"
+          "jersey": "52"
         },
         {
           "slug": "bobby-okereke",
@@ -825,9 +825,9 @@
           "jersey": "98"
         },
         {
-          "slug": "patrick-jones-ii",
+          "slug": "trevis-gipson",
           "posLabel": "ROLB",
-          "jersey": "91"
+          "jersey": "52"
         },
         {
           "slug": "devin-lloyd",
@@ -1255,9 +1255,9 @@
           "jersey": "21"
         },
         {
-          "slug": "tyson-campbell",
+          "slug": "myles-harden",
           "posLabel": "CB",
-          "jersey": "7"
+          "jersey": "26"
         },
         {
           "slug": "ronnie-hickman",
@@ -1307,9 +1307,9 @@
           "jersey": "21"
         },
         {
-          "slug": "tyson-campbell",
+          "slug": "myles-harden",
           "posLabel": "CB",
-          "jersey": "7"
+          "jersey": "26"
         },
         {
           "slug": "mekhi-blackmon",
@@ -1359,9 +1359,9 @@
           "jersey": "21"
         },
         {
-          "slug": "tyson-campbell",
+          "slug": "myles-harden",
           "posLabel": "CB",
-          "jersey": "7"
+          "jersey": "26"
         },
         {
           "slug": "mekhi-blackmon",
@@ -1369,9 +1369,9 @@
           "jersey": "29"
         },
         {
-          "slug": "myles-harden",
+          "slug": "noah-igbinoghene",
           "posLabel": "CB",
-          "jersey": "26"
+          "jersey": "20"
         },
         {
           "slug": "ronnie-hickman",
@@ -1586,9 +1586,9 @@
           "jersey": "15"
         },
         {
-          "slug": "alex-singleton",
-          "posLabel": "ILB",
-          "jersey": "49"
+          "slug": "dondrea-tillman",
+          "posLabel": "RILB",
+          "jersey": "92"
         },
         {
           "slug": "justin-strnad",
@@ -1638,9 +1638,9 @@
           "jersey": "96"
         },
         {
-          "slug": "alex-singleton",
-          "posLabel": "ILB",
-          "jersey": "49"
+          "slug": "nik-bonitto",
+          "posLabel": "LILB",
+          "jersey": "15"
         },
         {
           "slug": "justin-strnad",
@@ -1695,9 +1695,9 @@
           "jersey": "96"
         },
         {
-          "slug": "alex-singleton",
-          "posLabel": "ILB",
-          "jersey": "49"
+          "slug": "justin-strnad",
+          "posLabel": "ILB2",
+          "jersey": "40"
         },
         {
           "slug": "pat-surtain-ii",
@@ -2061,9 +2061,9 @@
           "jersey": "7"
         },
         {
-          "slug": "carrington-valentine",
-          "posLabel": "CB",
-          "jersey": "24"
+          "slug": "kamal-hadden",
+          "posLabel": "NB",
+          "jersey": "36"
         },
         {
           "slug": "evan-williams",
@@ -2100,9 +2100,9 @@
           "jersey": "55"
         },
         {
-          "slug": "henry-tootoo",
+          "slug": "aiden-fisher",
           "posLabel": "WLB",
-          "jersey": "39"
+          "jersey": "59"
         },
         {
           "slug": "wade-woodaz",
@@ -2157,9 +2157,9 @@
           "jersey": "55"
         },
         {
-          "slug": "henry-tootoo",
+          "slug": "aiden-fisher",
           "posLabel": "WLB",
-          "jersey": "39"
+          "jersey": "59"
         },
         {
           "slug": "wade-woodaz",
@@ -2214,9 +2214,9 @@
           "jersey": "55"
         },
         {
-          "slug": "henry-tootoo",
-          "posLabel": "WLB",
-          "jersey": "39"
+          "slug": "wade-woodaz",
+          "posLabel": "MLB",
+          "jersey": "30"
         },
         {
           "slug": "derek-stingley-jr",
@@ -2350,9 +2350,9 @@
           "jersey": "7"
         },
         {
-          "slug": "justin-walley",
+          "slug": "kapena-gushiken",
           "posLabel": "NB",
-          "jersey": "27"
+          "jersey": "34"
         },
         {
           "slug": "cam-bynum",
@@ -2402,14 +2402,14 @@
           "jersey": "7"
         },
         {
-          "slug": "justin-walley",
-          "posLabel": "NB",
-          "jersey": "27"
-        },
-        {
           "slug": "kapena-gushiken",
           "posLabel": "NB",
           "jersey": "34"
+        },
+        {
+          "slug": "justin-walley",
+          "posLabel": "NB",
+          "jersey": "27"
         },
         {
           "slug": "cam-bynum",
@@ -3168,9 +3168,9 @@
           "jersey": "31"
         },
         {
-          "slug": "jeremy-chinn",
+          "slug": "dalton-johnson",
           "posLabel": "SS",
-          "jersey": "11"
+          "jersey": "43"
         }
       ],
       "nickel": [
@@ -3225,9 +3225,9 @@
           "jersey": "31"
         },
         {
-          "slug": "jeremy-chinn",
+          "slug": "dalton-johnson",
           "posLabel": "SS",
-          "jersey": "11"
+          "jersey": "43"
         }
       ],
       "dime": [
@@ -3282,9 +3282,9 @@
           "jersey": "31"
         },
         {
-          "slug": "jeremy-chinn",
+          "slug": "dalton-johnson",
           "posLabel": "SS",
-          "jersey": "11"
+          "jersey": "43"
         }
       ]
     },
@@ -3810,9 +3810,9 @@
     "NO": {
       "base": [
         {
-          "slug": "anfernee-jennings",
+          "slug": "chase-young",
           "posLabel": "LOLB",
-          "jersey": "33"
+          "jersey": "99"
         },
         {
           "slug": "khristian-boyd",
@@ -3867,9 +3867,9 @@
       ],
       "nickel": [
         {
-          "slug": "anfernee-jennings",
+          "slug": "chase-young",
           "posLabel": "LOLB",
-          "jersey": "33"
+          "jersey": "99"
         },
         {
           "slug": "vernon-broughton",
@@ -3924,9 +3924,9 @@
       ],
       "dime": [
         {
-          "slug": "anfernee-jennings",
+          "slug": "chase-young",
           "posLabel": "LOLB",
-          "jersey": "33"
+          "jersey": "99"
         },
         {
           "slug": "vernon-broughton",
@@ -4171,9 +4171,9 @@
           "jersey": "97"
         },
         {
-          "slug": "tvondre-sweat",
+          "slug": "jowon-briggs",
           "posLabel": "NT",
-          "jersey": "99"
+          "jersey": "91"
         },
         {
           "slug": "david-bailey",
@@ -4863,9 +4863,9 @@
           "jersey": "91"
         },
         {
-          "slug": "derick-hall",
+          "slug": "demarcus-lawrence",
           "posLabel": "RUSH",
-          "jersey": "58"
+          "jersey": "0"
         },
         {
           "slug": "drake-thomas",
@@ -4920,9 +4920,9 @@
           "jersey": "91"
         },
         {
-          "slug": "derick-hall",
+          "slug": "demarcus-lawrence",
           "posLabel": "RUSH",
-          "jersey": "58"
+          "jersey": "0"
         },
         {
           "slug": "drake-thomas",
@@ -4935,9 +4935,9 @@
           "jersey": "13"
         },
         {
-          "slug": "devon-witherspoon",
+          "slug": "nehemiah-pritchett",
           "posLabel": "LCB",
-          "jersey": "21"
+          "jersey": "28"
         },
         {
           "slug": "trevon-diggs",
@@ -4945,9 +4945,9 @@
           "jersey": "16"
         },
         {
-          "slug": "ty-okada",
-          "posLabel": "S",
-          "jersey": "39"
+          "slug": "devon-witherspoon",
+          "posLabel": "CB",
+          "jersey": "21"
         },
         {
           "slug": "nick-emmanwori",
@@ -4977,9 +4977,9 @@
           "jersey": "91"
         },
         {
-          "slug": "derick-hall",
+          "slug": "demarcus-lawrence",
           "posLabel": "RUSH",
-          "jersey": "58"
+          "jersey": "0"
         },
         {
           "slug": "ernest-jones-iv",
@@ -4997,9 +4997,9 @@
           "jersey": "16"
         },
         {
-          "slug": "ty-okada",
-          "posLabel": "S",
-          "jersey": "39"
+          "slug": "nehemiah-pritchett",
+          "posLabel": "CB",
+          "jersey": "28"
         },
         {
           "slug": "rodney-thomas",
@@ -5367,9 +5367,9 @@
           "jersey": "98"
         },
         {
-          "slug": "charles-omenihu",
+          "slug": "jerzhan-newton",
           "posLabel": "DL",
-          "jersey": "90"
+          "jersey": "95"
         },
         {
           "slug": "tim-settle",
@@ -5424,9 +5424,9 @@
           "jersey": "98"
         },
         {
-          "slug": "charles-omenihu",
+          "slug": "jerzhan-newton",
           "posLabel": "DL",
-          "jersey": "90"
+          "jersey": "95"
         },
         {
           "slug": "deatrich-wise",
@@ -5481,9 +5481,9 @@
           "jersey": "98"
         },
         {
-          "slug": "charles-omenihu",
+          "slug": "jerzhan-newton",
           "posLabel": "DL",
-          "jersey": "90"
+          "jersey": "95"
         },
         {
           "slug": "deatrich-wise",
